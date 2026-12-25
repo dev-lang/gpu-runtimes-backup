@@ -1,0 +1,27 @@
+# === Salidas del backup (NO versionar: pueden pesar varios GB) ===
+
+# Carpetas de backup generadas por el script (launcher-plugins-backup_yyyyMMdd_HHmmssfff)
+launcher-plugins-backup_*/
+
+# Si apuntás el destino a una subcarpeta fija dentro del repo
+backup/
+repos/
+releases/
+nuget/
+
+# Artefactos sueltos del backup
+*.nupkg
+manifest.csv
+manifest.json
+backup_*.log
+
+# === Windows / editores ===
+Thumbs.db
+desktop.ini
+*.tmp
+.vs/
+.vscode/
+*.user
+
+# === Lo que SÍ se versiona: los .ps1, el .bat y el README ===
+# (no hace falta listarlos; quedan incluidos por defecto)
