@@ -76,3 +76,7 @@ La lista se configura en el array `$Plugins` dentro del script. Por defecto baja
 - Algunos componentes no son repos con código fuente (DLSS 5 NR firmado, Ray Reconstruction): se documentan pero no se descargan por separado.
 - Los repos grandes (SDL, Streamline, FidelityFX, XeSS) pueden pesar varios GB en modo mirror.
 - El script solo respalda repositorios públicos ya existentes; no redistribuye binarios propios.
+
+## Licencia
+
+MIT — ver [LICENSE](LICENSE).
